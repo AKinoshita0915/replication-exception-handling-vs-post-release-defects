@@ -1,4 +1,4 @@
-# Python packages for the anti-pattern pipeline (Milestones 3 and 4). Python 3.11 or newer.
+# Python packages for the anti-pattern pipeline (Milestones 3 and 4). Python 3.12 or newer.
 # Versions below are the ones the committed results were regenerated with (Linux, Python 3.13).
 pandas==3.1.1
 numpy==2.5.5

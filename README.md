@@ -23,7 +23,7 @@ cd replication-exception-handling-vs-post-release-defects
 ./reproduce.sh
 ```
 
-You need Python 3.11 or newer, git and an internet connection. For the JTratch comparison you also need a Java 8 JDK. If the script can't find one it skips that step and says so. How we built and ran JTratch is in `antipatterns/run_jtratch.md`.
+You need Python 3.12 or newer, git and an internet connection. For the JTratch comparison you also need a Java 8 JDK. If the script can't find one it skips that step and says so. How we built and ran JTratch is in `antipatterns/run_jtratch.md`.
 
 The script sets up a virtual environment, clones the four libraries and checks that each one is at the release commit we used, then runs the detector, the statistics, the sensitivity checks, the BASE vs BSAP comparison and the JTratch comparison. The last thing it does is run `antipatterns/check_results.py`, which compares the new numbers with the ones in our reports. If everything matches you see `16 of 16 checks passed`. On a clean folder it took under 3 minutes, plus the time to clone.
 

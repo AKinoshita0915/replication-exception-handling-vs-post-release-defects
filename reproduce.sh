@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Regenerates every number in the Milestone 3 and 4 reports and in the final report from scratch.
 #   ./reproduce.sh [WORKDIR]      (default WORKDIR: ./work, ignored by git)
-# Needs: python3 (3.11+), git, internet access. For the JTratch cross-check also a Java 8 JDK
+# Needs: python3 (3.12+), git, internet access. For the JTratch cross-check also a Java 8 JDK
 # (set JAVA8_HOME, or have `/usr/libexec/java_home -v 1.8` or /usr/lib/jvm/java-8-* available);
 # without Java 8 that one step is skipped and reported.
 # Time: about 15 minutes (most of it cloning the four libraries), plus about 5 minutes for the twelve-release analysis.
