@@ -1,0 +1,49 @@
+file-releases: 386  unique files: 145  defective file-releases: 31  unique defective files: 26
+
+per release: files, defective, files with a Dummy Handler, defective with a Dummy Handler
+  lang39       files  37  defective  6  dummy 10  defective&dummy 2
+  lang312      files  39  defective  1  dummy 10  defective&dummy 1
+  lang314      files  41  defective  4  dummy 10  defective&dummy 3
+  codec113     files  12  defective  0  dummy  0  defective&dummy 0
+  codec115     files  12  defective  0  dummy  0  defective&dummy 0
+  codec116     files  12  defective  1  dummy  0  defective&dummy 0
+  compress121  files  53  defective  4  dummy  9  defective&dummy 2
+  compress122  files  53  defective  0  dummy 10  defective&dummy 0
+  compress125  files  57  defective 11  dummy 11  defective&dummy 5
+  gson287      files  22  defective  0  dummy  5  defective&dummy 0
+  gson210      files  24  defective  1  dummy  5  defective&dummy 1
+  gson211      files  24  defective  3  dummy  4  defective&dummy 0
+
+pooled 2x2 [[def&dummy, def&no], [other&dummy, other&no]] = [[14, 17], [60, 295]]
+pooled Fisher (files treated as independent, so p is optimistic): OR 4.05, p 0.0005
+Dummy Handler in 45.2% of defective and 16.9% of other file-releases
+median LOC: defective 1015, other 302
+
+== Logistic regression: defective ~ Dummy Handler + log10(LOC) + library, file-clustered standard errors ==
+  all 12 releases                        OR  3.30  95% CI  1.50-  7.27  p 0.003   (n=386, defective=31)
+  first four releases only (as in A4)    OR  4.34  95% CI  1.23- 15.33  p 0.023   (n=134, defective=19)
+  extra eight releases only              OR  3.21  95% CI  0.99- 10.39  p 0.052   (n=252, defective=12)
+  without Lang                           OR  3.29  95% CI  1.28-  8.49  p 0.014   (n=269, defective=20)
+  without Codec                          OR  3.30  95% CI  1.49-  7.28  p 0.003   (n=350, defective=30)
+  without Compress                       OR  2.60  95% CI  0.87-  7.74  p 0.086   (n=223, defective=16)
+  without Gson                           OR  3.81  95% CI  1.60-  9.11  p 0.003   (n=316, defective=27)
+
+== Alternative definitions of the flag (E3) ==
+  empty handlers only                    OR  3.30  95% CI  1.50-  7.27  p 0.003   (n=386, defective=31)
+  Dummy Handler + return-only/continue/break OR  2.13  95% CI  0.96-  4.72  p 0.063   (n=386, defective=31)
+  fixes after window also count          OR  2.70  95% CI  1.19-  6.14  p 0.018   (n=386, defective=38)
+
+== Mantel-Haenszel by release (12 strata) and by library ==
+  by release  (7 usable strata): OR 4.14  95% CI 1.83-9.37  p 0.0003  (files treated as independent)
+  by library  (3 usable strata): OR 3.81  95% CI 1.76-8.26  p 0.0004  (files treated as independent)
+  per-release OR (0.5 added to cells): lang39 1.5, lang312 9.3, lang314 9.5, codec116 7.7, compress121 5.7, compress125 5.3, gson210 13.0, gson211 0.6
+  releases with OR above 1: 7 of 8 that have defective files
+
+== Final test (E7): Firth logistic, file-cluster bootstrap with 2000 usable resamples ==
+Dummy Handler odds ratio (Firth): 3.22, 95% bootstrap interval 1.36 to 7.47; share of resamples with OR > 1: 0.997
+Nagelkerke R2, apparent: BASE 0.173, BSAP 0.216
+Nagelkerke R2, optimism-corrected: BASE 0.067, BSAP 0.107; gain of BSAP over BASE = +0.040
+  apparent gain in the resamples: median +0.038, 95% range +0.002 to +0.120; share of resamples with a positive gain: 1.000
+Decision rule (interval above 1 and gain above 0): SUPPORTED
+
+power of a two-proportion test at the observed shares, 31 vs 355 file-releases (ignores clustering, so optimistic): 0.92

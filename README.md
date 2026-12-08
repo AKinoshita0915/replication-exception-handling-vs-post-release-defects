@@ -83,6 +83,21 @@ The details and the limits are in `antipatterns/README.md`.
 
 Files are matched by path, without rename tracking. The resulting file lists are in `counts/`.
 
+## Final report: twelve releases
+
+For the final report we added two earlier releases per library (three per library, at least twelve months apart, so the one-year windows do not overlap). The new file lists are in `counts/extra_releases/` (one folder per release, plus `releases.csv`). The commands that produced them are in `counts/extra_releases/mine_release.sh` (git part) and `counts/extra_releases/jira_keys.sh` (JIRA bug keys for Lang, Codec and Compress); the Gson links come from the GitHub issue timeline (`gson_issue_timeline.json`).
+
+| File | What it does |
+|---|---|
+| `antipatterns/multi_release.py` | runs the detector on all 12 releases, writes `results/multi_files.csv` and `results/multi_blocks.csv` |
+| `antipatterns/multi_models.py` | file-clustered models, Firth test, corrected R², the decision rule; writes `results/multi_models.txt` |
+| `antipatterns/check_final.py` | compares the regenerated numbers with the ones in the final report |
+| `antipatterns/make_audit_sheets.py` | builds the blind audit sheets (60 blocks, 30 fix links) in `results/audit_*.csv` |
+
+Main result (see `results/multi_models.txt`): 386 catch-file observations (145 distinct files), 31 defective. A defective file has about 3.3 times the odds of containing a Dummy Handler after adjusting for size and library (Firth OR 3.22, 95% bootstrap interval 1.36 to 7.47). The corrected R² gain of BSAP over BASE is +0.040. By the decision rule written before the extra releases were mined, the hypothesis is supported, but the result depends on Compress and is weaker if return-only handlers are added to the flag.
+
+`./reproduce.sh` now also reruns these steps (step 6 of 7) and ends with `check_final.py`.
+
 ## What is left
 
-The baseline, the detector, the four-library comparison and the JTratch check are done. Still to do for the final report: more releases per library (to get more defective files), the return-only and continue/break handlers, a bigger manual check, and a clean final run of `reproduce.sh`.
+The blind audit of 60 blocks and 30 fix-commit links (`results/audit_*_blind.csv`) is done by two members who did not write the detector. Everything else is in the final report.

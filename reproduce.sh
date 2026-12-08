@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Regenerates every number in the Milestone 3 and 4 reports from scratch.
+# Regenerates every number in the Milestone 3 and 4 reports and in the final report from scratch.
 #   ./reproduce.sh [WORKDIR]      (default WORKDIR: ./work, ignored by git)
 # Needs: python3 (3.11+), git, internet access. For the JTratch cross-check also a Java 8 JDK
 # (set JAVA8_HOME, or have `/usr/libexec/java_home -v 1.8` or /usr/lib/jvm/java-8-* available);
 # without Java 8 that one step is skipped and reported.
-# Time: about 15 minutes (most of it cloning the four libraries).
+# Time: about 15 minutes (most of it cloning the four libraries), plus about 5 minutes for the twelve-release analysis.
 set -euo pipefail
 
 REPO="$(cd "$(dirname "$0")" && pwd)"
@@ -15,12 +15,12 @@ RES="$WORK/results"
 mkdir -p "$RES"
 say() { printf '\n== %s\n' "$*"; }
 
-say "1/6 Python environment ($WORK/venv)"
+say "1/7 Python environment ($WORK/venv)"
 [ -d "$WORK/venv" ] || python3 -m venv "$WORK/venv"
 "$WORK/venv/bin/pip" install -q -r "$REPO/requirements.txt"
 PY="$WORK/venv/bin/python3"
 
-say "2/6 The four libraries at the release commits (full history; needed for process metrics)"
+say "2/7 The four libraries at the release commits (full history; needed for process metrics)"
 clone() {  # dir url tag expected-short-hash
   if [ ! -d "$WORK/full/$1/.git" ]; then
     git clone -q --single-branch --branch "$3" "$2" "$WORK/full/$1"
@@ -37,18 +37,18 @@ for pair in lang:commons-lang codec:commons-codec compress:commons-compress gson
   ln -sfn "$WORK/full/${pair%%:*}" "$WORK/src/${pair##*:}"
 done
 
-say "3/6 Detector, comparison, models, independent re-check (Milestone 3)"
+say "3/7 Detector, comparison, models, independent re-check (Milestone 3)"
 cd "$AP"
 $PY detect.py "$WORK/src" "$REPO/counts" "$RES"
 $PY analyse.py "$RES"
 $PY stats_models.py "$WORK/src" "$RES"
 $PY crosscheck.py "$WORK/src" "$REPO/counts" "$RES"
 
-say "4/6 Sensitivity analysis and BASE versus BSAP (Milestone 4)"
+say "4/7 Sensitivity analysis and BASE versus BSAP (Milestone 4)"
 $PY sensitivity.py "$WORK/src" "$RES"
 $PY bsap_model.py "$WORK/full" "$RES"
 
-say "5/6 JTratch cross-check (Milestone 4)"
+say "5/7 JTratch cross-check (Milestone 4)"
 J8="${JAVA8_HOME:-}"
 [ -z "$J8" ] && [ -x /usr/libexec/java_home ] && J8=$(/usr/libexec/java_home -v 1.8 2>/dev/null || true)
 [ -z "$J8" ] && J8=$(ls -d /usr/lib/jvm/java-8-* /usr/lib/jvm/*1.8.0* 2>/dev/null | head -1 || true)
@@ -80,5 +80,14 @@ else
   $PY "$AP/jtratch_crosscheck.py" "$RES/jtratch" "$RES"
 fi
 
-say "6/6 Check the regenerated results against the numbers in the reports"
+say "6/7 Twelve releases for the final report (3 per library; needs the other release tags)"
+for d in lang codec compress gson; do
+  git -C "$WORK/full/$d" fetch -q origin 'refs/tags/*:refs/tags/*'
+done
+cd "$AP"
+$PY multi_release.py "$WORK/src" "$REPO/counts" "$RES"
+$PY multi_models.py "$RES"
+
+say "7/7 Check the regenerated results against the numbers in the reports"
 $PY "$AP/check_results.py" "$RES" "$AP/results"
+$PY "$AP/check_final.py" "$RES" "$AP/results"

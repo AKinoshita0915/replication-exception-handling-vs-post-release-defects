@@ -1,0 +1,433 @@
+{
+ "g287": [
+  {
+   "issue": 2110,
+   "reason": "completed",
+   "created": "2022-04-21T07:02:06Z",
+   "closed": "2022-12-16T17:57:25Z",
+   "commits": []
+  },
+  {
+   "issue": 2107,
+   "reason": "completed",
+   "created": "2022-04-21T01:32:10Z",
+   "closed": "2022-06-23T00:39:41Z",
+   "commits": []
+  },
+  {
+   "issue": 2103,
+   "reason": "completed",
+   "created": "2022-04-08T11:10:51Z",
+   "closed": "2022-04-11T21:26:06Z",
+   "commits": []
+  },
+  {
+   "issue": 2093,
+   "reason": "completed",
+   "created": "2022-03-24T06:21:53Z",
+   "closed": "2022-04-18T02:09:21Z",
+   "commits": []
+  },
+  {
+   "issue": 2092,
+   "reason": "completed",
+   "created": "2022-03-18T09:01:43Z",
+   "closed": "2022-04-05T17:06:07Z",
+   "commits": []
+  },
+  {
+   "issue": 2088,
+   "reason": "completed",
+   "created": "2022-03-07T17:25:24Z",
+   "closed": "2022-03-08T01:46:41Z",
+   "commits": []
+  },
+  {
+   "issue": 2069,
+   "reason": "completed",
+   "created": "2022-02-01T10:29:17Z",
+   "closed": "2022-06-06T18:58:51Z",
+   "commits": []
+  },
+  {
+   "issue": 2067,
+   "reason": "completed",
+   "created": "2022-01-29T19:10:34Z",
+   "closed": "2022-02-04T15:20:32Z",
+   "commits": []
+  },
+  {
+   "issue": 2066,
+   "reason": "completed",
+   "created": "2022-01-27T14:18:53Z",
+   "closed": "2022-07-21T18:53:53Z",
+   "commits": []
+  },
+  {
+   "issue": 2064,
+   "reason": "completed",
+   "created": "2022-01-25T20:03:57Z",
+   "closed": "2022-10-12T19:09:42Z",
+   "commits": []
+  },
+  {
+   "issue": 2057,
+   "reason": "completed",
+   "created": "2022-01-13T10:28:25Z",
+   "closed": "2022-04-24T03:48:49Z",
+   "commits": []
+  },
+  {
+   "issue": 2045,
+   "reason": "completed",
+   "created": "2021-12-31T07:17:12Z",
+   "closed": "2022-01-02T21:20:51Z",
+   "commits": []
+  },
+  {
+   "issue": 2042,
+   "reason": "completed",
+   "created": "2021-12-29T23:01:44Z",
+   "closed": "2026-05-11T19:53:33Z",
+   "commits": []
+  },
+  {
+   "issue": 2038,
+   "reason": "completed",
+   "created": "2021-12-24T09:07:41Z",
+   "closed": "2021-12-28T17:25:04Z",
+   "commits": []
+  },
+  {
+   "issue": 2035,
+   "reason": "completed",
+   "created": "2021-12-19T14:39:28Z",
+   "closed": "2021-12-24T01:24:09Z",
+   "commits": []
+  },
+  {
+   "issue": 2032,
+   "reason": "completed",
+   "created": "2021-12-13T01:02:41Z",
+   "closed": "2022-10-10T23:10:51Z",
+   "commits": []
+  },
+  {
+   "issue": 2029,
+   "reason": "completed",
+   "created": "2021-12-02T02:59:16Z",
+   "closed": "2021-12-03T16:16:26Z",
+   "commits": []
+  },
+  {
+   "issue": 2028,
+   "reason": "completed",
+   "created": "2021-11-29T13:56:35Z",
+   "closed": "2021-12-09T21:31:50Z",
+   "commits": []
+  },
+  {
+   "issue": 2023,
+   "reason": "completed",
+   "created": "2021-11-19T11:19:38Z",
+   "closed": "2021-11-19T16:52:25Z",
+   "commits": []
+  },
+  {
+   "issue": 2020,
+   "reason": "completed",
+   "created": "2021-11-17T09:03:29Z",
+   "closed": "2021-11-18T07:15:50Z",
+   "commits": []
+  },
+  {
+   "issue": 2010,
+   "reason": "completed",
+   "created": "2021-11-02T20:01:54Z",
+   "closed": "2021-11-28T17:59:46Z",
+   "commits": []
+  },
+  {
+   "issue": 2007,
+   "reason": "completed",
+   "created": "2021-11-02T00:02:26Z",
+   "closed": "2022-04-04T14:42:37Z",
+   "commits": []
+  },
+  {
+   "issue": 2002,
+   "reason": "completed",
+   "created": "2021-10-28T13:28:30Z",
+   "closed": "2021-11-02T15:51:26Z",
+   "commits": []
+  },
+  {
+   "issue": 1996,
+   "reason": "completed",
+   "created": "2021-10-18T14:11:58Z",
+   "closed": "2021-10-20T20:17:48Z",
+   "commits": []
+  },
+  {
+   "issue": 1981,
+   "reason": "completed",
+   "created": "2021-09-30T12:47:11Z",
+   "closed": "2021-10-25T18:32:10Z",
+   "commits": [
+    "53db9e82888a344ce5ebea566734cf7b8f89f0bc",
+    "ca1df7f7e09f6b1a763882029dd7057f475b31de"
+   ]
+  },
+  {
+   "issue": 1908,
+   "reason": "completed",
+   "created": "2021-06-11T15:33:43Z",
+   "closed": "2022-08-21T20:29:41Z",
+   "commits": [
+    "01ab13f701e6db84bdf37f602ef7af3c8d5c2f35",
+    "2d1981d39bfcadfeac553582494abaec2fc5d737",
+    "55115a5ca259787ce8d4deb7952d198f50591f92"
+   ]
+  },
+  {
+   "issue": 1907,
+   "reason": "completed",
+   "created": "2021-06-10T21:28:43Z",
+   "closed": "2026-11-16T13:55:13Z",
+   "commits": []
+  },
+  {
+   "issue": 2070,
+   "reason": "not_planned",
+   "created": "2022-02-03T03:54:43Z",
+   "closed": "2024-07-22T22:43:06Z",
+   "commits": []
+  },
+  {
+   "issue": 2059,
+   "reason": "not_planned",
+   "created": "2022-01-20T16:07:31Z",
+   "closed": "2023-10-13T17:15:47Z",
+   "commits": []
+  }
+ ],
+ "g210": [
+  {
+   "issue": 2516,
+   "reason": "completed",
+   "created": "2023-10-19T13:13:36Z",
+   "closed": "2023-10-26T07:26:21Z",
+   "commits": []
+  },
+  {
+   "issue": 2506,
+   "reason": "completed",
+   "created": "2023-10-05T08:14:03Z",
+   "closed": "2023-10-06T20:28:47Z",
+   "commits": []
+  },
+  {
+   "issue": 2503,
+   "reason": "completed",
+   "created": "2023-10-01T11:01:32Z",
+   "closed": "2023-10-01T20:38:57Z",
+   "commits": []
+  },
+  {
+   "issue": 2501,
+   "reason": "completed",
+   "created": "2023-09-29T11:17:55Z",
+   "closed": "2024-09-24T00:35:06Z",
+   "commits": []
+  },
+  {
+   "issue": 2485,
+   "reason": "completed",
+   "created": "2023-09-05T14:52:37Z",
+   "closed": "2023-09-06T20:43:00Z",
+   "commits": [
+    "5b2a18da52436d2fe6dfa5542604b1015540943f"
+   ]
+  },
+  {
+   "issue": 2464,
+   "reason": "completed",
+   "created": "2023-08-09T11:05:24Z",
+   "closed": "2023-08-11T17:57:54Z",
+   "commits": []
+  },
+  {
+   "issue": 2457,
+   "reason": "completed",
+   "created": "2023-08-02T11:43:01Z",
+   "closed": "2023-08-02T11:58:46Z",
+   "commits": []
+  },
+  {
+   "issue": 2439,
+   "reason": "completed",
+   "created": "2023-07-20T16:42:45Z",
+   "closed": "2023-07-20T16:59:57Z",
+   "commits": []
+  },
+  {
+   "issue": 2438,
+   "reason": "completed",
+   "created": "2023-07-20T11:09:25Z",
+   "closed": "2023-09-30T20:23:33Z",
+   "commits": []
+  },
+  {
+   "issue": 2427,
+   "reason": "completed",
+   "created": "2023-06-23T05:12:36Z",
+   "closed": "2023-08-28T12:13:11Z",
+   "commits": []
+  },
+  {
+   "issue": 2417,
+   "reason": "completed",
+   "created": "2023-06-09T07:14:10Z",
+   "closed": "2023-06-28T22:08:35Z",
+   "commits": []
+  },
+  {
+   "issue": 2414,
+   "reason": "completed",
+   "created": "2023-06-08T09:05:53Z",
+   "closed": "2023-06-28T21:38:06Z",
+   "commits": []
+  },
+  {
+   "issue": 2407,
+   "reason": "completed",
+   "created": "2023-06-04T00:44:31Z",
+   "closed": "2023-08-29T15:41:07Z",
+   "commits": []
+  },
+  {
+   "issue": 2406,
+   "reason": "completed",
+   "created": "2023-06-03T11:46:33Z",
+   "closed": "2023-06-03T12:19:46Z",
+   "commits": []
+  },
+  {
+   "issue": 2380,
+   "reason": "completed",
+   "created": "2023-05-01T11:49:23Z",
+   "closed": "2023-05-01T15:33:15Z",
+   "commits": []
+  },
+  {
+   "issue": 2356,
+   "reason": "completed",
+   "created": "2023-03-25T05:33:23Z",
+   "closed": "2023-03-25T06:05:05Z",
+   "commits": []
+  },
+  {
+   "issue": 2334,
+   "reason": "completed",
+   "created": "2023-03-04T11:49:51Z",
+   "closed": "2023-03-06T16:24:11Z",
+   "commits": [
+    "04b1941ee28eb0914266d234c4a3069b483a8293",
+    "609ce8779ca15065ae3916be276aae2b24b13e75",
+    "6d4ae45ee8bc3274a049987fffeeb82bc58662b5",
+    "85ebaf7c3553a5d5c058fd6067824a7c5258d07f"
+   ]
+  },
+  {
+   "issue": 2301,
+   "reason": "completed",
+   "created": "2023-01-21T21:17:43Z",
+   "closed": "2023-01-21T21:22:52Z",
+   "commits": []
+  },
+  {
+   "issue": 2297,
+   "reason": "completed",
+   "created": "2023-01-11T12:05:33Z",
+   "closed": "2023-01-15T22:18:05Z",
+   "commits": []
+  },
+  {
+   "issue": 2292,
+   "reason": "completed",
+   "created": "2022-12-20T15:11:36Z",
+   "closed": "2022-12-21T01:51:56Z",
+   "commits": []
+  },
+  {
+   "issue": 2286,
+   "reason": "completed",
+   "created": "2022-12-14T21:53:45Z",
+   "closed": "2022-12-17T23:28:16Z",
+   "commits": []
+  },
+  {
+   "issue": 2272,
+   "reason": "completed",
+   "created": "2022-12-07T17:04:44Z",
+   "closed": "2022-12-07T18:36:59Z",
+   "commits": []
+  },
+  {
+   "issue": 2244,
+   "reason": "completed",
+   "created": "2022-11-25T13:15:13Z",
+   "closed": "2022-11-26T08:20:18Z",
+   "commits": []
+  },
+  {
+   "issue": 2242,
+   "reason": "completed",
+   "created": "2022-11-24T10:00:16Z",
+   "closed": "2022-11-24T20:19:00Z",
+   "commits": []
+  },
+  {
+   "issue": 2240,
+   "reason": "completed",
+   "created": "2022-11-21T23:54:39Z",
+   "closed": "2022-11-24T11:27:13Z",
+   "commits": []
+  },
+  {
+   "issue": 2494,
+   "reason": "not_planned",
+   "created": "2023-09-22T20:37:24Z",
+   "closed": "2023-09-23T15:42:27Z",
+   "commits": []
+  },
+  {
+   "issue": 2471,
+   "reason": "not_planned",
+   "created": "2023-08-16T04:47:58Z",
+   "closed": "2023-08-16T15:32:59Z",
+   "commits": []
+  },
+  {
+   "issue": 2419,
+   "reason": "not_planned",
+   "created": "2023-06-14T13:43:36Z",
+   "closed": "2024-01-07T23:03:19Z",
+   "commits": []
+  },
+  {
+   "issue": 2413,
+   "reason": "not_planned",
+   "created": "2023-06-07T05:12:36Z",
+   "closed": "2023-06-07T17:54:24Z",
+   "commits": []
+  },
+  {
+   "issue": 2402,
+   "reason": "not_planned",
+   "created": "2023-05-30T01:56:39Z",
+   "closed": "2023-05-30T18:28:40Z",
+   "commits": []
+  }
+ ]
+}
