@@ -1,0 +1,14 @@
+src/main/java/org/apache/commons/lang3/ClassPathUtils.java
+src/main/java/org/apache/commons/lang3/RandomStringUtils.java
+src/main/java/org/apache/commons/lang3/StringUtils.java
+src/main/java/org/apache/commons/lang3/builder/DiffBuilder.java
+src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java
+src/main/java/org/apache/commons/lang3/builder/ToStringBuilder.java
+src/main/java/org/apache/commons/lang3/math/Fraction.java
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java
+src/main/java/org/apache/commons/lang3/reflect/MethodUtils.java
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java
+src/main/java/org/apache/commons/lang3/time/DateUtils.java
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java

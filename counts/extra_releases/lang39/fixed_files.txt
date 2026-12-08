@@ -1,0 +1,8 @@
+src/main/java/org/apache/commons/lang3/AnnotationUtils.java
+src/main/java/org/apache/commons/lang3/BooleanUtils.java
+src/main/java/org/apache/commons/lang3/CharSet.java
+src/main/java/org/apache/commons/lang3/ClassUtils.java
+src/main/java/org/apache/commons/lang3/Functions.java
+src/main/java/org/apache/commons/lang3/StringUtils.java
+src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java
+src/main/java/org/apache/commons/lang3/reflect/MethodUtils.java

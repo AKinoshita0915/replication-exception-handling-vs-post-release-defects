@@ -1,0 +1,13 @@
+name,library,folder,tag,release_date,window_end,subdir,list_source
+lang39,Lang,commons-lang,commons-lang-3.9,2019-04-10,2020-04-10,src/main/java,extra
+lang312,Lang,commons-lang,rel/commons-lang-3.12.0,2021-02-26,2022-02-26,src/main/java,extra
+lang314,Lang,commons-lang,rel/commons-lang-3.14.0,2023-11-18,2024-11-18,src/main/java,original
+codec113,Codec,commons-codec,commons-codec-1.13,2019-07-21,2020-07-21,src/main/java,extra
+codec115,Codec,commons-codec,rel/commons-codec-1.15,2020-08-28,2021-08-28,src/main/java,extra
+codec116,Codec,commons-codec,rel/commons-codec-1.16.0,2023-06-17,2024-06-17,src/main/java,original
+compress121,Compress,commons-compress,rel/1.21,2021-07-09,2022-07-09,src/main/java,extra
+compress122,Compress,commons-compress,rel/1.22,2022-10-25,2023-10-25,src/main/java,extra
+compress125,Compress,commons-compress,rel/commons-compress-1.25.0,2023-11-12,2024-11-12,src/main/java,original
+gson287,Gson,gson,gson-parent-2.8.7,2021-05-24,2022-05-24,gson/src/main/java,extra
+gson210,Gson,gson,gson-parent-2.10,2022-10-24,2023-10-24,gson/src/main/java,extra
+gson211,Gson,gson,gson-parent-2.11.0,2024-05-19,2025-05-19,gson/src/main/java,original
